@@ -1,6 +1,6 @@
 module github.com/sphr2k/charmcli/k8s
 
-go 1.26.0
+go 1.27.0
 
 require (
 	github.com/sphr2k/charmcli v0.0.0-20260823221808-8236e01e5f8d
